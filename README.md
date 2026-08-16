@@ -58,7 +58,15 @@ Saytdagi barcha ma'lumotlar `index.html` ichidagi **`CONFIG`** obyektida:
 ulanadi. Sheet ulangach, menyu ma'lumotlari Sheet'dan o'qiladi, `menuFallback` esa
 faqat Sheet ishlamagan holatda fallback sifatida ishlaydi (mavjud integratsiya saqlanadi).
 
-## Vercel'ga deploy (bepul)
+## Sayt jonli (GitHub Pages)
+
+Sayt **GitHub Pages**'da ishga tushirilgan:
+
+👉 **https://ztech-com.github.io/La-Mia-Vita/**
+
+Har safar `git push` qilganingizda sayt avtomatik yangilanadi.
+
+## Vercel'ga deploy (bepul, muqobil)
 
 1. Loyihani GitHub'ga yuklang (repo yarating → `git push`).
 2. [vercel.com](https://vercel.com) ga kiring → **Add New Project** → GitHub reponi tanlang.
